@@ -132,7 +132,7 @@ function Products() {
   };
 
   const eliminarProducto = async (id) => {
-    const confirmacion = window.confirm("¿Estás seguro de eliminar este producto de la base de datos?");
+    const confirmacion = window.confirm("¿Estás seguro de eliminar este producto de la base de datos ?");
     
     if (confirmacion) {
       try {
@@ -158,7 +158,7 @@ function Products() {
       {/* CABECERA CON EL BOTÓN */}
       <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 2 }}>
         <Typography variant="h4">
-          Inventario de Productos
+          Productos
         </Typography>
         <Button 
           variant="contained" 
